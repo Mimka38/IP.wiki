@@ -1,3 +1,4 @@
 лабораторная 38-39
-https://github.com/Mimka38/IP/blob/main/lec37/index.html
 
+
+https://mimka38.github.io/IP/lec37/index.html
